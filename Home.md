@@ -1,4 +1,4 @@
-Welcome to the XMindTemplates wiki!
+Welcome to the XMind Templates wiki!
 
 ![](https://d1cedvxeo5ngwa.cloudfront.net/assets/img/illu-old%202.png)
 
