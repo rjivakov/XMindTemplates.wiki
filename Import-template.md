@@ -1,1 +1,7 @@
-Will show you how to import template in XMind
+### Summary
+
+### Prerequisites
+
+### Steps
+
+### Result
