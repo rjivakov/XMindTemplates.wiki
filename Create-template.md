@@ -1,1 +1,7 @@
-Will show you how to create template to be able to reuse it again
+### Summary
+
+### Prerequisites
+
+### Steps
+
+### Result
