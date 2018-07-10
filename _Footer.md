@@ -1,1 +1,1 @@
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/XMind_Logo.png/800px-XMind_Logo.png)
+![XMind](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/XMind_Logo.png/320px-XMind_Logo.png)
