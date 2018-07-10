@@ -1,1 +1,7 @@
-Will show you how to choose already created template
+## Summary
+
+## Prerequisites
+
+## Steps
+
+## Result
