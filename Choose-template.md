@@ -10,7 +10,7 @@ In order to be able to choose Template you must have installed XMind. You can do
 3. Choose a template that will fit your case
 ![](https://image.ibb.co/fdO8mo/2018_07_11_080934.png)
 
-![](https://ibb.co/he0hCT)
+![](https://image.ibb.co/iKJDK8/2018_07_11_081024.png)
 
 ### Result
 You choose XMind template and can start work on it.
