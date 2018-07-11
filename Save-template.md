@@ -6,7 +6,7 @@ You must have a finished map to be able to save template.
 
 ### Steps
 1. Go to top menu and click on "**File**" -> "**Save As Template...**"
-2. Name the template
+2. **Name** the template
 3. Clikc "**Ok**" button
 
 ![](https://image.ibb.co/kgqzsT/2018_07_11_083847.png)
