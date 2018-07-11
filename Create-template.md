@@ -1,5 +1,5 @@
 ### Summary
-Here you will find information how to create XMind template and save it.
+Here you will find information about how to create XMind 8 template and save it.
 
 ### Prerequisites
 
