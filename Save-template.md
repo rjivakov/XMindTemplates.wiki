@@ -2,7 +2,7 @@
 Here you will find information about how to save **_XMind 8_ _Template_**.
 
 ### Prerequisites
-You must have a finish map to be able to save template.
+You must have a finished map to be able to save template.
 
 ### Steps
 1. Go to top menu and click on "File" -> "Save As Template..."
