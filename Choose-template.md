@@ -2,7 +2,7 @@
 Here you will find information about how to choose _**XMind 8 Template**_
 
 ### Prerequisites
-In order to be able to choose Template you must have installed XMind 8. You can do that [here](https://www.xmind.net/download/win/)
+In order to be able to choose _Template_ you must have installed _XMind 8_. You can do that [here](https://www.xmind.net/download/win/)
 
 ### Steps
 1. Go to top menu an click on "_File_" -> "_New_"
