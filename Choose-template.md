@@ -5,6 +5,12 @@ Here you will find information about how to choose XMind Template
 In order to be able to choose Template you must have installed XMind. You can do that [here](https://www.xmind.net/download/win/)
 
 ### Steps
-1. 
+1. Go to top menu an click on File -> New
+2. On top from radio button select choose "Templates"
+3. Choose a template that will fit your case
+![](https://ibb.co/e7WHe8)
+
+![](https://ibb.co/he0hCT)
 
 ### Result
+You choose XMind template and can start work on it.
