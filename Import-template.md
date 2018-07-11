@@ -2,12 +2,12 @@
 Here you will find information about how to import template in XMind 8
 
 ### Prerequisites
-You must have already created template with compatible extension like ".xmind" or ".xmt".
+You must already have created template with compatible extension like ".xmind" or ".xmt".
 
 ### Steps
 1. Go to top menu and click on "File" -> "Open"
 2. Find your template on the disk and select it.
-3. Go to top menu and click on "File" -> "Save As Template"
+3. Go to top menu and click on "File" -> "Save As Template..."
 4. Give a name to the new template
 
 ### Result
