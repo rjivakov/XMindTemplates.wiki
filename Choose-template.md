@@ -16,4 +16,4 @@ In order to be able to choose _Template_ you must have installed _XMind 8_. You 
 ![](https://image.ibb.co/iKJDK8/2018_07_11_081024.png)
 
 ### Result
-You select **_XMind 8 template_** and you are ready to use it.
+You select **_XMind 8 Template_** and you are ready to use it.
