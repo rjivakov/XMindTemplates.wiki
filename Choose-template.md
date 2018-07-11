@@ -1,8 +1,8 @@
 ### Summary
-Here you will find information about how to choose XMind Template
+Here you will find information about how to choose XMind 8 Template
 
 ### Prerequisites
-In order to be able to choose Template you must have installed XMind. You can do that [here](https://www.xmind.net/download/win/)
+In order to be able to choose Template you must have installed XMind 8. You can do that [here](https://www.xmind.net/download/win/)
 
 ### Steps
 1. Go to top menu an click on File -> New
@@ -13,4 +13,4 @@ In order to be able to choose Template you must have installed XMind. You can do
 ![](https://image.ibb.co/iKJDK8/2018_07_11_081024.png)
 
 ### Result
-You choose XMind template and can start work on it.
+You choose XMind template and now can start work on it.
