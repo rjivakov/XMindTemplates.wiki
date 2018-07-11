@@ -10,5 +10,15 @@ You must already have created template with compatible extension like ".xmind" o
 3. Go to top menu and click on "File" -> "Save As Template..."
 4. Give a name to the new template
 
+![](https://image.ibb.co/naZERo/2018_07_11_083816.png)
+
+***
+
+![](https://image.ibb.co/kgqzsT/2018_07_11_083847.png)
+
+***
+
+![](https://image.ibb.co/b4w5XT/2018_07_11_083928.png)
+
 ### Result
 Now you import a new template and save it to the XMind template library
